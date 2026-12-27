@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: ratelimiter
+  data:
+    redis:
+      timeout: 500ms
+      connect-timeout: 500ms
+ratelimit:
+  capacity: 5
+  refill-per-sec: 1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
